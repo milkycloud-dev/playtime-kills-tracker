@@ -554,6 +554,7 @@ public class StatsPlugin extends JavaPlugin implements Listener {
             }
             writeLog(c);
             c.commit();
+            c.setAutoCommit(true);
             prune(c);
         } catch (SQLException ex) {
             getLogger().warning("Сброс в базу не удался, данные вернутся в следующий раз: "
