@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.notebuns.stats;
 
 import org.bukkit.Bukkit;
@@ -46,7 +52,10 @@ import java.util.concurrent.ConcurrentHashMap;
  * Дельты собираются на основном потоке (Bukkit API нельзя трогать из
  * асинхронного), а запись в базу уходит в асинхронную задачу.
  */
+@InflexusProprietary
 public class StatsPlugin extends JavaPlugin implements Listener {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_80f4948cc359168e8863d0e3";
 
     private static final ZoneId TZ = ZoneId.of("Europe/Moscow");
 

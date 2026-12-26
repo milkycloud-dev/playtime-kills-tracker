@@ -35,3 +35,15 @@ tasks.named('jar', Jar) {
         exclude 'META-INF/MANIFEST.MF', 'META-INF/*.SF', 'META-INF/*.RSA', 'META-INF/*.DSA', 'META-INF/maven/**'
     }
 }
+
+tasks.named('jar', Jar) {
+    manifest {
+        attributes(
+            'Implementation-Title': 'playtime-kills-tracker',
+            'Implementation-Vendor': 'milkydev.xyz',
+            'License': 'Proprietary - https://inflexus.world/abuse',
+            'Inflexus-Scope': 'Original contributions only. See META-INF/NOTICE.txt',
+            'Inflexus-Policy': 'https://inflexus.world/api/v1/compat/80f4948cc359168e8863d0e3.json'
+        )
+    }
+}

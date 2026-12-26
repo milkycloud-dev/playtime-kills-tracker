@@ -10,3 +10,7 @@ run/
 *.log
 .DS_Store
 Thumbs.db
+
+CANARY_REGISTRY.json
+PRIOR_ART_MANIFEST.json
+IP_ENFORCEMENT_PLAYBOOK.md

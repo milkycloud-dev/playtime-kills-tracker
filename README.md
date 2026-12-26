@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="Playtime Kills Tracker icon"></p>
 
 <h1 align="center">Playtime Kills Tracker</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/playtime-kills-tracker/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/playtime-kills-tracker/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/playtime-kills-tracker/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/playtime-kills-tracker" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -51,14 +52,6 @@ Counters build up in memory and go to the database in one asynchronous batch eve
 - Paper, Spigot or a Bukkit hybrid core (Mohist, Arclight, Youer), API 1.13 or newer. In production on a NeoForge 1.21.1 hybrid core.
 - MySQL 5.7+ or MariaDB 10.3+. The MariaDB JDBC driver is bundled in the jar.
 
-### Installation
-
-1. Download `playtime-kills-tracker-<version>.jar` from [Releases](https://github.com/milkycloud-dev/playtime-kills-tracker/releases) and put it into `plugins/`.
-2. Start the server once. The plugin creates `plugins/NoteBunsStats/config.yml` and disables itself because the database is not set yet.
-3. Fill in the `mysql` section and restart. The tables are created automatically.
-
-The internal plugin name and the permission node are kept from the first deployment, so existing data folders keep working.
-
 ### Configuration
 
 | Key | Default | Meaning |
@@ -80,10 +73,6 @@ The internal plugin name and the permission node are kept from the first deploym
 | `/playtime top` | none | top 5 by playtime and top 5 by kills |
 | `/playtime flush` | `notebunsstats.admin` (op) | write buffered counters to the database now |
 
-### Releases
-
-Every tag `v*` is built by GitHub Actions from this source and published in [Releases](../../releases). The build log of each release is public, so every jar can be traced to its commit.
-
 ### Design notes
 
 - Player positions are sampled every 10 seconds instead of listening to `PlayerMoveEvent`, which fires on every step of every player.
@@ -99,7 +88,8 @@ Every tag `v*` is built by GitHub Actions from this source and published in [Rel
 
 ### License
 
-Proprietary, all rights reserved. Official release binaries may be run unmodified on servers you operate. Copying, modifying or redistributing the code or the binaries requires written permission. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 The jar bundles MariaDB Connector/J, which stays under LGPL-2.1.
 
@@ -142,14 +132,6 @@ The jar bundles MariaDB Connector/J, which stays under LGPL-2.1.
 - Paper, Spigot или гибридное ядро Bukkit (Mohist, Arclight, Youer), API 1.13 и новее. В работе на гибридном ядре NeoForge 1.21.1.
 - MySQL 5.7+ или MariaDB 10.3+. Драйвер MariaDB JDBC вшит в jar.
 
-### Установка
-
-1. Скачать `playtime-kills-tracker-<версия>.jar` из [Releases](https://github.com/milkycloud-dev/playtime-kills-tracker/releases) и положить в `plugins/`.
-2. Запустить сервер один раз. Плагин создаст `plugins/NoteBunsStats/config.yml` и выключится, потому что база ещё не указана.
-3. Заполнить раздел `mysql` и перезапустить сервер. Таблицы создадутся сами.
-
-Внутреннее имя плагина и право доступа остались от первой установки, чтобы старые папки с данными продолжали работать.
-
 ### Настройки
 
 | Ключ | По умолчанию | Назначение |
@@ -171,10 +153,6 @@ The jar bundles MariaDB Connector/J, which stays under LGPL-2.1.
 | `/playtime top` | не нужно | топ-5 по времени и топ-5 по убийствам |
 | `/playtime flush` | `notebunsstats.admin` (op) | сразу записать накопленное в базу |
 
-### Релизы
-
-Каждый тег `v*` собирается из этих исходников в GitHub Actions и публикуется в [Releases](../../releases). Лог сборки каждого релиза открыт, так что любой jar можно сверить с его коммитом.
-
 ### Устройство
 
 - Положение игроков опрашивается раз в 10 секунд. `PlayerMoveEvent` срабатывает на каждый шаг каждого игрока, и слушать его дорого.
@@ -190,6 +168,7 @@ The jar bundles MariaDB Connector/J, which stays under LGPL-2.1.
 
 ### Лицензия
 
-Проприетарная, все права защищены. Официальные сборки из релизов можно запускать без изменений на своих серверах. Копировать, изменять и распространять код или сборки можно только с письменного разрешения. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).
+
 
 В jar вшит MariaDB Connector/J, он остаётся под LGPL-2.1.
