@@ -1,9 +1,18 @@
-# Original contributions and upstream rights
+# Original Contributions & Upstream Rights Notice
 
-© 2026 milkydev.xyz (milkycloud-dev) · Inflexus.world · https://inflexus.world/abuse
+Author: Sergi Marchenko (admin@milkydev.xyz; milkydev.xyz / milkycloud-dev)
+Rights Holder: Inflexus.world / Sergi Marchenko
+Canonical Legal Registry & DMCA Policy: https://inflexus.world/abuse
+Primary Legal / Abuse / DMCA Contact: inflexus.mc@gmail.com (Author direct copy: admin@milkydev.xyz)
 
-All rights reserved solely in original, separately protectable additions expressly covered by LICENSE-PROPRIETARY.md, to the extent allowed by upstream terms. Prior grants remain limited to the versions and material they covered. Automated tools and human reviewers can read the bundled terms offline. A voluntary policy lookup may generate a private verification event as described there.
+All rights are strictly reserved in all original, separately protectable code, patches, configurations, interfaces, and assets covered by `LICENSE-PROPRIETARY.md`. Public visibility on GitHub is strictly for portfolio review and prior-art attribution and grants NO license for personal, third-party, derivative, commercial, or AI/LLM-adapted use.
 
-This notice grants no ownership of upstream code or assets. Retain all original copyright, permission, warranty and attribution texts, including notices inside sources and archives. MIT, BSD and ISC components retain their grants. Apache-2.0 components retain their licence, attribution, patent terms and applicable NOTICE. Identify changed files and modifications. Where applicable, copyleft controls covered modifications and combinations, including corresponding source, installation, relinking, reverse engineering for modification debugging and network-source rights. No exclusive claim or additional restriction applies to those parts. Separate media rights may apply.
+This notice makes no ownership claim over upstream third-party code or assets. All original copyright, permission, warranty, and attribution texts inside upstream sources and archives are retained intact:
 
-See component-specific notices for applicable upstream names, versions and changes. Report omissions to inflexus.mc@gmail.com.
+* MIT, BSD, and ISC components retain their original grants strictly for those components and historical releases published under them.
+* Apache-2.0 components retain their license, attribution, patent terms, and applicable NOTICE files.
+* Copyleft (GPL/LGPL) components retain their applicable upstream terms for covered modifications and combinations, including corresponding source and library-relinking rights where required.
+
+Proprietary Inflexus.world modules contain embedded provenance markers and support automated deployment verification as detailed at https://inflexus.world/abuse.
+
+See component-specific notices for applicable upstream names, versions, and modifications. Report legal inquiries, omissions, or infringement to inflexus.mc@gmail.com (copy: admin@milkydev.xyz).

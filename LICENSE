@@ -1,41 +1,49 @@
-# Inflexus NoteBuns proprietary licence · 2026-12-26
+# Inflexus.world / NoteBuns Proprietary License · 2026-12-27
 
-© 2026 milkydev.xyz (author, also credited as milkycloud-dev). Rights holder for covered work — Inflexus.world. All rights reserved. Canonical notice and permissions — https://inflexus.world/abuse · inflexus.mc@gmail.com.
+© 2026 Sergi Marchenko (admin@milkydev.xyz; also milkydev.xyz / milkycloud-dev). Rights Holder: Inflexus.world / Sergi Marchenko. All Rights Reserved.
+Canonical legal registry, anti-piracy policy, and DMCA notice: https://inflexus.world/abuse
+Primary Legal / Abuse / DMCA Contact: inflexus.mc@gmail.com (Author direct copy: admin@milkydev.xyz).
 
-## 1. Three tiers of rights
+## 1. Repository Legal Classification (Three-Tier Model)
 
-**Open source for security transparency.** Public melody-launcher-src and melody-launcher-minecraft keep MIT for launcher source. Review and audit are welcome. Public fastasyncworldedit-32bit and fawe-hybrid-patch retain GPL and applicable upstream terms. No proprietary restriction here applies to open code. Inflexus.world and NoteBuns marks, original logos, custom UI artwork and MeowlodyNote mascot assets are reserved to their owners, subject to prior grants.
+**Open-Source for Security Auditability.** Client launcher repositories `melody-launcher-src` and `melody-launcher-minecraft` are published under the MIT License strictly for security auditing and client transparency. Public forks `fastasyncworldedit-32bit` and `fawe-hybrid-patch` remain under the GPL and applicable upstream licenses. The MIT license applies strictly to launcher source code; the `Inflexus.world` and `NoteBuns` trademarks, logos, custom UI artwork, branding, and the `MeowlodyNote` mascot remain **All Rights Reserved** and are excluded from open-source grants.
 
-**Public source-available portfolio · All Rights Reserved — View Only.** For proprietary plugin and mod repositories, including vanilla-gateway-neoforge and NoteBuns fixes, publication permits portfolio review, educational reading and authorship verification only. From the first revision adopting these terms, no third-party execution grant applies to new versions. Do not copy, compile for deployment, modify, redistribute, run on third-party servers or adapt with AI/LLMs without permission. GitHub platform rights, applicable law and upstream licences remain unaffected. Historical release permissions remain attached to the versions previously published under them. They do not extend to later revisions.
+**Public Engineering Portfolio (Source-Available / View-Only — All Rights Reserved).** Proprietary repositories (including `vanilla-gateway-neoforge`, server plugins, client mods, fixes, and tools) are publicly visible on GitHub solely for technical portfolio evaluation of the author (**Sergi Marchenko**, `admin@milkydev.xyz`) and public prior-art attribution. **Public visibility on GitHub is NOT a license.** Compiling for deployment, running on third-party servers, copying, modifying, redistributing, commercially exploiting, or AI/LLM-adapting this code is strictly prohibited. Historical permissions explicitly granted under prior open-licensed historical releases remain bounded strictly to those historical releases and do not extend to new versions, updates, or proprietary modules.
 
-**Private infrastructure.** Core services, private server logic and deployment tooling are restricted to authorised personnel. Access to public projects confers no access or rights to private repositories.
+**Private Core Infrastructure.** Internal services, private modules, server-side core logic, management panels, updaters, and deployment pipelines are strictly private and confidential. Access to public repositories grants no rights or access to private infrastructure.
 
-### Scope and permission
+## 2. Scope and Limited Player License
 
-This edition governs only original Inflexus expression expressly distributed under it, including designated software, launcher extensions, UI, text, textures, models, audio, resource packs, configuration and documentation. No claim is made to Minecraft, upstream code, user content, unowned media, methods, facts, functional interfaces or isolated identifiers. Third-party notices and licences govern their material. Separately granted permissions remain effective within their scope. Where a component carries an open licence, that licence prevails for it. No restriction here impairs applicable rights to replace libraries or debug such modifications.
+This license governs all proprietary **Inflexus.world / NoteBuns** works, including server plugins, client mods, patches, compiled bytecode, source code, data schemas, packet structures, configurations, automation scripts, custom UIs (GUIs/HUDs), loading screens, menus, textures, 3D models, resource packs, custom audio, original text, localizations, web interfaces, and brand elements. Third-party mods, libraries, and media retain the copyright and licensing terms of their respective owners.
 
-Players may download, install, update and run unmodified official client releases for personal play on official Inflexus servers. Staff may operate designated components within their written authorisation. No other rights are granted. A separate written grant controls its stated scope. Material breach ends these permissions to the extent allowed by law. Stop affected use and remove unauthorised copies, preserving legal evidence.
+Players are granted only a limited, revocable, non-exclusive license to download and run unmodified official client releases **strictly for personal gameplay on official Inflexus.world servers** (`play.inflexus.world`). Staff may operate designated components solely within explicit written authorization. Any breach terminates all granted permissions immediately and automatically.
 
-## 2. Restrictions and reservation
+## 3. Absolute Prohibition of Personal, Third-Party, Derivative & Commercial Use
 
-Except as permitted above or by law, do not extract, reproduce, scrape, redistribute, sell, sublicense, publish, host, decompile, disassemble, reverse engineer, translate, modify, remove provenance notices or create derivatives of covered material. This includes partial copying of protected selections or arrangements of code, variables, schemas, configs and assets, automated ingestion, training, AI/LLM-assisted rewriting or adaptation and deployment on unauthorised private, public or commercial servers. We expressly reserve text and data mining rights under Article 4(3) of Directive (EU) 2019/790 where available. Mandatory rights, including applicable observation, interoperability, backup, research, quotation and fair use exceptions, remain intact.
+Without an explicit, prior written license agreement from **Inflexus.world / Sergi Marchenko**, it is strictly and unconditionally prohibited to:
 
-## 3. Broadcasts
+1. **Deploy or Use on Any Unauthorized Server:** copy, extract, compile for deployment, install, or execute protected plugins, mods, patches, configurations, assets, or resource packs on any personal, private, public, staging, or third-party server.
+2. **Exploit Commercially in Any Form:** use any **Inflexus.world** code, modules, UIs, or visual assets for any commercial purpose whatsoever, including paid server access/whitelists, donations, paid subscriptions, in-game stores, sponsorships, paid advertising, or promotion of rival projects.
+3. **Redistribute or Repackage:** redistribute, publish, host, resell, sublicense, mirror, or upload copies to third-party file hosts, CDNs, Discord servers, Telegram bots, third-party launchers, or external modpacks.
+4. **Decompile, Reverse Engineer, or Create Derivatives:** decompile, disassemble, reverse engineer, strip or alter provenance/copyright notices, modify code, borrow protected modules, classes, structures, schemas, or configs, or create derivative works.
+5. **AI / LLM Scraping, Rewriting & Adaptation Ban:** automated scraping, dataset ingestion, model training, and feeding source or decompiled code/assets into AI or LLM tools/agents to rewrite, refactor, port, obscure origin, or generate derivative adaptations are strictly prohibited. All Text and Data Mining (TDM) rights are expressly and fully reserved under **Article 4(3) of Directive (EU) 2019/790**.
 
-Players and creators have a general, revocable, non-exclusive licence to stream, clip and publish VODs of gameplay strictly on official Inflexus.world servers, subject to server rules. Obtain separate rights for third-party material. Revocation is prospective, subject to applicable law.
+## 4. Streaming, Recording & Content Creation
 
-Streaming, archiving, clipping or advertising unofficial copies or derivative servers on Twitch, YouTube, Kick, TikTok, Discord or elsewhere is prohibited where it would display or communicate without permission protected menus, HUDs, launcher screens, textures, models, packs, custom audio, lore or UI text. Verified unauthorised uses may lead to prompt targeted notices, subject to exceptions and platform review.
+**Unrestricted Permission on Official Servers (No Prior Notice Required).** All players, streamers, and content creators are granted a free, non-exclusive, revocable license **WITHOUT prior notification or written approval** to broadcast live streams, record gameplay, publish videos, shorts, clips, and VOD archives, and monetize their content (ads, subscriptions, donations) on **ALL platforms** (Twitch, YouTube, Kick, TikTok, VK Play, Telegram, etc.), strictly on the condition that gameplay takes place exclusively on official **Inflexus.world** servers in compliance with server rules.
 
-## 4. Optional verification
+**Zero Tolerance for Streaming or Advertising Infringing Servers.** Broadcasting, recording, clipping, archiving, or advertising unauthorized third-party, pirated, or derivative servers on Twitch, YouTube, Kick, TikTok, Discord, or any other platform while displaying or using protected **Inflexus.world** works (including custom menus, HUDs, loading screens, launcher UIs, textures, models, resource packs, custom audio, original text, or branding) is strictly prohibited and will result in immediate DMCA Takedown Notices and abuse complaints without prior warning.
 
-Some server builds offer automated licence/update checks to flag unverified deployments. Off by default. When an operator opts in and an official local deployment marker is absent or mismatched, a startup may send one HTTPS request to inflexus.world with module identifier, build identifier and unverified status. No player data, file contents, paths, hardware or local secret is sent by this check. Failure does not restrict play. Manual policy and schema requests also reach the service. Network peers necessarily see connection information. The verification service uses IP addresses transiently for exclusions and records UTC, public module identifier, route and coarse client family for private review and optional alerts. No raw address, request headers, referrer or query is stored by this service. Verification is optional for tools and readers. Requests are inconclusive.
+## 5. Embedded Provenance & Automated Deployment Verification
 
-## 5. Enforcement and applicable law
+Proprietary **Inflexus.world** modules, plugins, mods, and packs contain embedded cryptographic and structural provenance markers (including bytecode-retained runtime annotations, manifest metadata, and deterministic signatures) and support automated deployment authenticity verification. Unauthorized deployments or requests to protected policy/schema endpoints are recorded in a private security audit log with UTC timestamps, module identifiers, and route metadata to support legal enforcement. This mechanism exists solely for IP protection and does not collect player personal data, passwords, or private user files.
 
-Inflexus.world reserves civil, administrative and platform remedies wherever available with jurisdiction over the operator, host, CDN, registrar, payment provider, distributor or broadcaster. This reservation creates no jurisdiction and does not displace mandatory local law. Berne national treatment applies where relevant.
+## 6. Multi-Jurisdictional Enforcement & Liability
 
-* United States — copyright law and applicable 17 U.S.C. § 512 notice and counter-notice processes, including applicable services of Twitch, GitHub, Discord, YouTube, Cloudflare and registrars within their actual roles.
-* European Union — national laws implementing Directives 2009/24/EC, (EU) 2019/790 and 2004/48/EC.
-* Russia — Civil Code Part IV, including Articles 1229, 1252, 1252.1, 1259, 1261, 1270 and 1301, and Federal Law 149-FZ Article 15.7 for eligible website notices. Elsewhere in the CIS apply the relevant national law and treaties.
+The rights holder reserves the right to pursue civil, administrative, and platform-level enforcement without prior warning in any applicable jurisdiction:
 
-Provided as available. To the extent lawful no warranty is offered. Mandatory liability and consumer protections remain unaffected.
+* **United States & International (DMCA / Berne Convention):** Berne Convention and **17 U.S.C. § 512 (DMCA)** binding takedown notices across US and global services (Twitch, GitHub, Discord, YouTube, Cloudflare, TLD registries, and registrars).
+* **European Union (EU):** Member State laws implementing **Directive 2009/24/EC**, **Directive 2004/48/EC**, **Directive (EU) 2019/790** (including Article 4(3) TDM/AI opt-out), and **Article 16 of Regulation (EU) 2022/2065 (Digital Services Act, DSA)**.
+* **Russian Federation & CIS:** **Part IV of the Civil Code of the Russian Federation** (Articles 1229, 1252, 1252.1, 1259, 1261, 1270, and Article 1301 statutory compensation up to 5,000,000 RUB or double license value), **Article 15.7 of Federal Law No. 149-FZ** (mandatory 24-hour website takedown), and applicable CIS national copyright statutes.
+
+Provided as available, without warranty to the maximum extent permitted by law. Mandatory statutory rights and upstream license terms for third-party components remain unaffected.
