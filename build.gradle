@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'io.github.milkycloud-dev'
-version = '1.0'
+version = '1.0.1'
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
@@ -20,7 +20,7 @@ configurations {
 
 dependencies {
     compileOnly 'io.papermc.paper:paper-api:1.20.1-R0.1-SNAPSHOT'
-    shade('org.mariadb.jdbc:mariadb-java-client:3.4.1') { transitive = false }
+    compileOnly 'org.mariadb.jdbc:mariadb-java-client:3.4.1'
 }
 
 tasks.withType(JavaCompile).configureEach {

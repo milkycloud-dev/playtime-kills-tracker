@@ -1,6 +1,6 @@
 name: NoteBunsStats
 main: com.notebuns.stats.StatsPlugin
-version: 1.0
+version: 1.0.1
 api-version: '1.13'
 author: milkycloud-dev
 website: https://github.com/milkycloud-dev/playtime-kills-tracker
@@ -14,3 +14,5 @@ permissions:
   notebunsstats.admin:
     description: Ручной сброс статистики в базу
     default: op
+libraries:
+  - org.mariadb.jdbc:mariadb-java-client:3.4.1
